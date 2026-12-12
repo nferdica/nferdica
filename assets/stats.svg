@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Nathan Ferdinando's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Commits  : 10357, Total PRs: 4029, Total Issues: 268, Contributed to (last year): 29</desc>
+        <desc id="descId">Total Commits  : 10358, Total PRs: 4029, Total Issues: 268, Contributed to (last year): 29</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 34.978361750267744;
+        stroke-dashoffset: 34.97833961952963;
       }
     }
   
