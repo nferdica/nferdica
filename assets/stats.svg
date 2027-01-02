@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Nathan Ferdinando's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Commits  : 10584, Total PRs: 4244, Total Issues: 268, Contributed to (last year): 30</desc>
+        <desc id="descId">Total Commits  : 9989, Total PRs: 4163, Total Issues: 268, Contributed to (last year): 27</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 34.973711746945554;
+        stroke-dashoffset: 34.987642017740065;
       }
     }
   
@@ -162,7 +162,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >10.6k</text>
+      >10k</text>
     </g>
   </g><g transform="translate(0, 28)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -207,7 +207,7 @@
         x="219.01"
         y="12.5"
         data-testid="contribs"
-      >30</text>
+      >27</text>
     </g>
   </g>
     </svg>
